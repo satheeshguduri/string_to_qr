@@ -1,12 +1,11 @@
 {
-    "name": "string_to_qr",
-    "short_name": "string_to_qr",
+    "name": "String to QR",
+    "short_name": "String to QR",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#F6F8FB",
+    "theme_color": "#146C94",
+    "description": "Create a QR code from any string.",
     "prefer_related_applications": false,
     "icons": [
         {
