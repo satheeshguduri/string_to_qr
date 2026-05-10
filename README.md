@@ -14,3 +14,4 @@ For web:
 ```sh
 flutter run -d chrome
 ```
+# string_to_qr
